@@ -1,0 +1,6 @@
+{
+  "name": "MediMind AI",
+  "description": "Modern AI-powered healthcare assistant with medical report analysis, voice chat, appointment and medication tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

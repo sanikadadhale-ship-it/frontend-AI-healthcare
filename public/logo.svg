@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Gradients matching the user's logo -->
+    <linearGradient id="brainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="60%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Left Side: Brain Circuit & Neural Network -->
+  <g filter="url(#glow)">
+    <!-- Neural Nodes & Connections -->
+    <path d="M 230 110 C 200 100, 160 115, 140 140 C 120 165, 120 200, 130 230 C 120 250, 115 280, 130 310 C 145 340, 180 365, 215 370 C 235 373, 245 350, 245 320" 
+          fill="none" stroke="url(#brainGrad)" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Internal Neural Network Mesh -->
+    <line x1="150" y1="160" x2="185" y2="190" stroke="url(#brainGrad)" stroke-width="3" />
+    <line x1="185" y1="190" x2="160" y2="230" stroke="url(#brainGrad)" stroke-width="3" />
+    <line x1="160" y1="230" x2="200" y2="250" stroke="url(#brainGrad)" stroke-width="3" />
+    <line x1="200" y1="250" x2="150" y2="290" stroke="url(#brainGrad)" stroke-width="3" />
+    <line x1="185" y1="190" x2="220" y2="210" stroke="url(#brainGrad)" stroke-width="3" />
+    <line x1="220" y1="210" x2="210" y2="280" stroke="url(#brainGrad)" stroke-width="3" />
+    <line x1="200" y1="250" x2="225" y2="330" stroke="url(#brainGrad)" stroke-width="3" />
+
+    <!-- Circuit Bus Lines leading down -->
+    <path d="M 185 300 L 210 320 L 210 380" fill="none" stroke="url(#brainGrad)" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M 210 280 L 230 300 L 230 380" fill="none" stroke="url(#brainGrad)" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M 230 250 L 245 265 L 245 380" fill="none" stroke="url(#brainGrad)" stroke-width="4.5" stroke-linejoin="round" />
+
+    <!-- Glowing Nodes (Circles) -->
+    <circle cx="150" cy="160" r="7" fill="#10B981" />
+    <circle cx="185" cy="190" r="8" fill="#06B6D4" />
+    <circle cx="160" cy="230" r="7" fill="#10B981" />
+    <circle cx="200" cy="250" r="8" fill="#3B82F6" />
+    <circle cx="150" cy="290" r="7" fill="#06B6D4" />
+    <circle cx="220" cy="210" r="7" fill="#10B981" />
+    <circle cx="210" cy="280" r="6" fill="#06B6D4" />
+    <circle cx="225" cy="330" r="6" fill="#3B82F6" />
+
+    <circle cx="210" cy="380" r="5" fill="#06B6D4" />
+    <circle cx="230" cy="380" r="5" fill="#3B82F6" />
+    <circle cx="245" cy="380" r="5" fill="#2563EB" />
+  </g>
+
+  <!-- Right Side: Heart Contour with ECG Pulse Line -->
+  <g filter="url(#glow)">
+    <path d="M 255 125 C 275 100, 320 95, 350 120 C 385 150, 385 200, 360 250 C 330 300, 275 345, 255 365" 
+          fill="none" stroke="url(#heartGrad)" stroke-width="12" stroke-linecap="round" />
+
+    <!-- ECG Pulse Waveform inside Right Heart -->
+    <path d="M 255 240 L 290 240 L 300 200 L 315 270 L 330 215 L 342 250 L 350 240 L 365 240" 
+          fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Floating Digital Data Pixels (Top Right) -->
+  <g fill="#06B6D4">
+    <rect x="375" y="105" width="12" height="12" rx="2" />
+    <rect x="393" y="105" width="12" height="12" rx="2" />
+    <rect x="393" y="123" width="12" height="12" rx="2" />
+    <rect x="375" y="141" width="10" height="10" rx="2" />
+  </g>
+
+  <!-- Wordmark "MediMind" -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+    <!-- "Medi" in crisp white -->
+    <text x="110" y="445" font-size="62" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Medi</text>
+    
+    <!-- Leaf on top of the 'i' in "Medi" -->
+    <path d="M 232 392 C 232 380, 245 375, 250 382 C 250 392, 238 398, 232 392 Z" fill="#10B981" />
+
+    <!-- "Mind" in Gradient -->
+    <text x="250" y="445" font-size="62" font-weight="800" fill="url(#textGrad)" letter-spacing="-1">Mind</text>
+  </g>
+
+  <!-- Subtitle Tagline -->
+  <text x="250" y="475" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle" letter-spacing="3">
+    AI-POWERED  •  HEART-CENTERED  •  LIFE-FOCUSED
+  </text>
+
+  <!-- Bottom Pulse Line -->
+  <path d="M 120 490 L 220 490 L 230 480 L 240 500 L 250 480 L 260 490 L 380 490" fill="none" stroke="url(#textGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
